@@ -1,1 +1,1 @@
-Getting the live timestamp to format and display properly on every frame was quite annoying. Figuring out the exact pixel coordinates so the rectangle and text actually lined up took a bit of trial and error.
+Getting the live timestamp to format and display properly on every frame was quite annoying. Figuring out the exact pixel coordinates so the rectangle and text actually lined up took a bit of trial and error.try-except was new for me so that took a little fiddling around with.
